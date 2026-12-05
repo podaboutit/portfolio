@@ -1,0 +1,6 @@
+# macOS Finder metadata
+.DS_Store
+
+# Design source files stay out of the published site
+*.pxd
+psd/
